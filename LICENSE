@@ -1,0 +1,16 @@
+﻿Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Applies to: hsklist.com's original compilation, grammar glosses, and the derived tables in
+this repository.
+
+Third-party components retain their own licences:
+- HSK 3.0 exam syllabus data (headwords, levels, writing-character lists, grammar outlines):
+  a public standard published by the Center for Language Education and Cooperation / China
+  Tests International. Facts and counts are not themselves copyrightable; this repo is not
+  affiliated with or endorsed by Chinese Test.
+- Radical indices and stroke counts: Unicode Unihan data (Unicode, Inc. 鈥?Unicode License),
+  field kRSUnicode / kTotalStrokes.
+
+You are free to share and adapt this material for any purpose, including commercially,
+provided you give appropriate attribution to hsklist.com and indicate the source syllabus.
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode

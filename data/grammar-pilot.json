@@ -1,0 +1,482 @@
+{
+    "dataset": "HSK 3.0 grammar patterns (pilot)",
+    "standard": "November 2025 HSK exam syllabus, grammar outline p.382+",
+    "source_pdf_sha8": "D8B66465",
+    "build_date": "2026-12-26",
+    "method": "patterns cross-checked against the official grammar outline; unverified consensus patterns quarantined",
+    "count": 59,
+    "rows": [
+        {
+            "level_code": "HSK1",
+            "seq": 1,
+            "pattern": "“是”字句（判断句）",
+            "gloss_en": "The verb 是 links subject and object to make an affirmative statement or classification.",
+            "example_zh": "我是学生。",
+            "example_en": "I am a student."
+        },
+        {
+            "level_code": "HSK1",
+            "seq": 2,
+            "pattern": "“有”字句",
+            "gloss_en": "有 expresses possession or existence.",
+            "example_zh": "我有一本书。",
+            "example_en": "I have a book."
+        },
+        {
+            "level_code": "HSK1",
+            "seq": 3,
+            "pattern": "名词谓语句",
+            "gloss_en": "A noun or noun phrase serves directly as the predicate, common for dates, weather, origin or age.",
+            "example_zh": "今天星期三。",
+            "example_en": "Today is Wednesday."
+        },
+        {
+            "level_code": "HSK1",
+            "seq": 4,
+            "pattern": "形容词谓语句",
+            "gloss_en": "An adjective acts as the predicate to describe the subject; 很 is often added.",
+            "example_zh": "她的汉语很好。",
+            "example_en": "Her Chinese is very good."
+        },
+        {
+            "level_code": "HSK1",
+            "seq": 5,
+            "pattern": "主谓谓语句",
+            "gloss_en": "A subject-predicate phrase itself acts as the predicate describing a larger topic.",
+            "example_zh": "他身体很好。",
+            "example_en": "He is in good health."
+        },
+        {
+            "level_code": "HSK1",
+            "seq": 6,
+            "pattern": "量词",
+            "gloss_en": "Numerals usually need a measure word before a noun: number + measure word + noun.",
+            "example_zh": "三个人、两本书。",
+            "example_en": "three people; two books."
+        },
+        {
+            "level_code": "HSK1",
+            "seq": 7,
+            "pattern": "疑问语气词“吗”",
+            "gloss_en": "Add 吗 at the end of a statement to form a yes-no question.",
+            "example_zh": "你是老师吗？",
+            "example_en": "Are you a teacher?"
+        },
+        {
+            "level_code": "HSK1",
+            "seq": 8,
+            "pattern": "人称代词",
+            "gloss_en": "Personal pronouns 我\/你\/他\/她; add 们 for plural.",
+            "example_zh": "我们是朋友。",
+            "example_en": "We are friends."
+        },
+        {
+            "level_code": "HSK1",
+            "seq": 9,
+            "pattern": "指示代词“这\/那”",
+            "gloss_en": "这 points to something near, 那 to something far.",
+            "example_zh": "这是我的书。",
+            "example_en": "This is my book."
+        },
+        {
+            "level_code": "HSK1",
+            "seq": 10,
+            "pattern": "否定副词“不”",
+            "gloss_en": "不 negates a verb or adjective before the predicate.",
+            "example_zh": "我不吃辣椒。",
+            "example_en": "I don't eat chili."
+        },
+        {
+            "level_code": "HSK1",
+            "seq": 11,
+            "pattern": "否定存在“没（有）”",
+            "gloss_en": "Use 没有 to negate 有 or an action.",
+            "example_zh": "我没有钱。",
+            "example_en": "I don't have money."
+        },
+        {
+            "level_code": "HSK1",
+            "seq": 12,
+            "pattern": "能愿动词“会”",
+            "gloss_en": "会 indicates an acquired skill or ability.",
+            "example_zh": "他会说日语。",
+            "example_en": "He can speak Japanese."
+        },
+        {
+            "level_code": "HSK1",
+            "seq": 13,
+            "pattern": "动词重叠",
+            "gloss_en": "Verb reduplication (VV) softens the action, implying a try or brief duration.",
+            "example_zh": "你看看这个。",
+            "example_en": "Take a look at this."
+        },
+        {
+            "level_code": "HSK2",
+            "seq": 1,
+            "pattern": "动态助词“了1”",
+            "gloss_en": "了 after a verb marks completion of the action.",
+            "example_zh": "我吃了早饭。",
+            "example_en": "I ate breakfast."
+        },
+        {
+            "level_code": "HSK2",
+            "seq": 2,
+            "pattern": "语气助词“了2”",
+            "gloss_en": "Sentence-final 了 marks a change of situation.",
+            "example_zh": "下雨了。",
+            "example_en": "It's starting to rain."
+        },
+        {
+            "level_code": "HSK2",
+            "seq": 3,
+            "pattern": "动态助词“过”",
+            "gloss_en": "过 after a verb marks a past experience.",
+            "example_zh": "我去过北京。",
+            "example_en": "I have been to Beijing."
+        },
+        {
+            "level_code": "HSK2",
+            "seq": 4,
+            "pattern": "“比”字句",
+            "gloss_en": "The 比 construction compares two things, marking the difference.",
+            "example_zh": "他比我高。",
+            "example_en": "He is taller than me."
+        },
+        {
+            "level_code": "HSK2",
+            "seq": 5,
+            "pattern": "连动句",
+            "gloss_en": "Serial verb construction: verb phrases in sequence show order, manner or purpose.",
+            "example_zh": "我去图书馆借书。",
+            "example_en": "I'll go to the library to borrow books."
+        },
+        {
+            "level_code": "HSK2",
+            "seq": 6,
+            "pattern": "“因为…所以…”",
+            "gloss_en": "Because…so…: a cause-result complex sentence.",
+            "example_zh": "因为下雨，所以我不去。",
+            "example_en": "Because it rained, I didn't go."
+        },
+        {
+            "level_code": "HSK2",
+            "seq": 7,
+            "pattern": "“虽然…但是…”",
+            "gloss_en": "Although…(but)…: concessive turn.",
+            "example_zh": "虽然很累，但是他很高兴。",
+            "example_en": "Although tired, he is happy."
+        },
+        {
+            "level_code": "HSK2",
+            "seq": 8,
+            "pattern": "“如果…就…”",
+            "gloss_en": "If…then…: hypothetical condition.",
+            "example_zh": "如果明天下雨，就不去了。",
+            "example_en": "If it rains tomorrow, I won't go."
+        },
+        {
+            "level_code": "HSK2",
+            "seq": 9,
+            "pattern": "“会”表推测",
+            "gloss_en": "会 can express likelihood.",
+            "example_zh": "他一会儿会来。",
+            "example_en": "He will probably come soon."
+        },
+        {
+            "level_code": "HSK3",
+            "seq": 1,
+            "pattern": "把字句（基本）",
+            "gloss_en": "The 把 construction brings the object forward to emphasize disposal\/result.",
+            "example_zh": "请把窗户关上。",
+            "example_en": "Please close the window."
+        },
+        {
+            "level_code": "HSK3",
+            "seq": 2,
+            "pattern": "结果补语",
+            "gloss_en": "Result complements like 完\/懂\/见\/到 state the outcome of an action.",
+            "example_zh": "我没听明白他的话。",
+            "example_en": "I didn't clearly understand what he said."
+        },
+        {
+            "level_code": "HSK3",
+            "seq": 3,
+            "pattern": "趋向补语",
+            "gloss_en": "Directional complements with 来\/去 indicate direction of movement.",
+            "example_zh": "他走进来，坐在椅子上。",
+            "example_en": "He walked in and sat down."
+        },
+        {
+            "level_code": "HSK3",
+            "seq": 4,
+            "pattern": "可能补语",
+            "gloss_en": "The 得\/不 forms express whether a result\/direction is achievable.",
+            "example_zh": "这个箱子我搬不动。",
+            "example_en": "I can't lift this box."
+        },
+        {
+            "level_code": "HSK3",
+            "seq": 5,
+            "pattern": "“一…就…”",
+            "gloss_en": "一…就… indicates one action immediately following another.",
+            "example_zh": "我一见到他就高兴。",
+            "example_en": "I'm happy as soon as I see him."
+        },
+        {
+            "level_code": "HSK3",
+            "seq": 6,
+            "pattern": "“不但…而且…”",
+            "gloss_en": "Not only…but also…: progressive.",
+            "example_zh": "他不但不生气，而且笑了。",
+            "example_en": "Not only was he not angry, he even smiled."
+        },
+        {
+            "level_code": "HSK3",
+            "seq": 7,
+            "pattern": "“只要…就…”",
+            "gloss_en": "As long as…then…: sufficient condition.",
+            "example_zh": "只要努力，就会进步。",
+            "example_en": "As long as you work hard, you'll improve."
+        },
+        {
+            "level_code": "HSK3",
+            "seq": 8,
+            "pattern": "“只有…才…”",
+            "gloss_en": "Only by…can…: necessary condition.",
+            "example_zh": "只有坚持，才能成功。",
+            "example_en": "Only by persisting can you succeed."
+        },
+        {
+            "level_code": "HSK3",
+            "seq": 9,
+            "pattern": "“一边…一边…”",
+            "gloss_en": "一边…一边… for two simultaneous actions.",
+            "example_zh": "他一边吃饭一边看电视。",
+            "example_en": "He watches TV while eating."
+        },
+        {
+            "level_code": "HSK3",
+            "seq": 10,
+            "pattern": "“又…又…”",
+            "gloss_en": "又…又… lists two parallel qualities\/actions.",
+            "example_zh": "她又聪明又勤奋。",
+            "example_en": "She is both smart and hardworking."
+        },
+        {
+            "level_code": "HSK3",
+            "seq": 11,
+            "pattern": "“越来越…”",
+            "gloss_en": "越来越… shows a growing degree over time.",
+            "example_zh": "天气越来越热了。",
+            "example_en": "It's getting hotter and hotter."
+        },
+        {
+            "level_code": "HSK3",
+            "seq": 12,
+            "pattern": "连动句（目的）",
+            "gloss_en": "Serial verbs expressing manner and purpose.",
+            "example_zh": "他去商店买牛奶。",
+            "example_en": "He went to the shop to buy milk."
+        },
+        {
+            "level_code": "HSK3",
+            "seq": 13,
+            "pattern": "存现句",
+            "gloss_en": "Existential sentence: a place phrase is followed by a verb and the thing present there.",
+            "example_zh": "墙上挂着一幅画。",
+            "example_en": "There is a painting on the wall."
+        },
+        {
+            "level_code": "HSK3",
+            "seq": 14,
+            "pattern": "“是不是”提问",
+            "gloss_en": "是不是 to confirm a situation.",
+            "example_zh": "你是不是不舒服？",
+            "example_en": "Are you not feeling well?"
+        },
+        {
+            "level_code": "HSK3",
+            "seq": 15,
+            "pattern": "“着”持续态",
+            "gloss_en": "着 indicates a sustained state or ongoing action.",
+            "example_zh": "门开着呢。",
+            "example_en": "The door is open."
+        },
+        {
+            "level_code": "HSK4",
+            "seq": 1,
+            "pattern": "“除了…以外”",
+            "gloss_en": "除了…以外 marks exclusion or addition.",
+            "example_zh": "除了他以外，大家都来了。",
+            "example_en": "Everyone came except him."
+        },
+        {
+            "level_code": "HSK4",
+            "seq": 2,
+            "pattern": "“不是…就是…”",
+            "gloss_en": "Either…or…: one of two.",
+            "example_zh": "他不是在家，就是在办公室。",
+            "example_en": "He is either home or in the office."
+        },
+        {
+            "level_code": "HSK4",
+            "seq": 3,
+            "pattern": "“是…的”强调句",
+            "gloss_en": "The 是…的 construction emphasizes time, manner or place of a past action.",
+            "example_zh": "我是坐火车来的。",
+            "example_en": "I came by train."
+        },
+        {
+            "level_code": "HSK4",
+            "seq": 4,
+            "pattern": "递进“甚至”",
+            "gloss_en": "甚至 introduces a further, striking case.",
+            "example_zh": "他忙得甚至忘了吃饭。",
+            "example_en": "He was so busy that he even forgot to eat."
+        },
+        {
+            "level_code": "HSK4",
+            "seq": 5,
+            "pattern": "“所”字结构",
+            "gloss_en": "所 + verb forms a nominal phrase; 为…所… marks literary passive.",
+            "example_zh": "这是我所说的道理。",
+            "example_en": "This is the point I was making."
+        },
+        {
+            "level_code": "HSK4",
+            "seq": 6,
+            "pattern": "“由”",
+            "gloss_en": "由 indicates agency, responsibility or source.",
+            "example_zh": "这件事由你负责。",
+            "example_en": "You are in charge of this."
+        },
+        {
+            "level_code": "HSK4",
+            "seq": 7,
+            "pattern": "“一+量词+比+一+量词”",
+            "gloss_en": "One measure at a time increasing.",
+            "example_zh": "一年比一年好。",
+            "example_en": "It gets better year by year."
+        },
+        {
+            "level_code": "HSK4",
+            "seq": 8,
+            "pattern": "“越…越…”",
+            "gloss_en": "The more…, the more….",
+            "example_zh": "你越说，他越生气。",
+            "example_en": "The more you talk, the angrier he gets."
+        },
+        {
+            "level_code": "HSK4",
+            "seq": 9,
+            "pattern": "“还是”选择问",
+            "gloss_en": "还是 for alternatives in questions.",
+            "example_zh": "你喝茶还是喝咖啡？",
+            "example_en": "Do you drink tea or coffee?"
+        },
+        {
+            "level_code": "HSK5",
+            "seq": 1,
+            "pattern": "“既然…就…”",
+            "gloss_en": "Since…(then)….: inferential cause.",
+            "example_zh": "既然知道错了，就改正。",
+            "example_en": "Since you know you're wrong, correct it."
+        },
+        {
+            "level_code": "HSK5",
+            "seq": 2,
+            "pattern": "“不管…都…”(书面)",
+            "gloss_en": "Written form of 无论.",
+            "example_zh": "不管遇到什么困难，都要坚持。",
+            "example_en": "Whatever the difficulty, keep going."
+        },
+        {
+            "level_code": "HSK5",
+            "seq": 3,
+            "pattern": "“从而”",
+            "gloss_en": "Thereby \/ thus indicating result.",
+            "example_zh": "减少浪费，从而降低成本。",
+            "example_en": "Cut waste, thereby lowering costs."
+        },
+        {
+            "level_code": "HSK5",
+            "seq": 4,
+            "pattern": "“因而”",
+            "gloss_en": "Therefore \/ as a result.",
+            "example_zh": "他准备充分，因而成功了。",
+            "example_en": "He was well prepared and therefore succeeded."
+        },
+        {
+            "level_code": "HSK5",
+            "seq": 5,
+            "pattern": "“一方面…另一方面…”",
+            "gloss_en": "On one hand… on the other….",
+            "example_zh": "一方面要快，另一方面要好。",
+            "example_en": "On one hand be fast; on the other be good."
+        },
+        {
+            "level_code": "HSK5",
+            "seq": 6,
+            "pattern": "“据…”",
+            "gloss_en": "According to….",
+            "example_zh": "据他说，这事是真的。",
+            "example_en": "According to him, it's true."
+        },
+        {
+            "level_code": "HSK5",
+            "seq": 7,
+            "pattern": "“把”字句否定式",
+            "gloss_en": "Negation goes before 把.",
+            "example_zh": "我没把消息告诉他。",
+            "example_en": "I didn't tell him the message."
+        },
+        {
+            "level_code": "HSK5",
+            "seq": 8,
+            "pattern": "“一…也\/都+不”",
+            "gloss_en": "Not a single….",
+            "example_zh": "他一句话也不说。",
+            "example_en": "He didn't say a word."
+        },
+        {
+            "level_code": "HSK6",
+            "seq": 1,
+            "pattern": "“为…所…”",
+            "gloss_en": "Literary passive.",
+            "example_zh": "他的计划为人们所接受。",
+            "example_en": "His plan was accepted by people."
+        },
+        {
+            "level_code": "HSK6",
+            "seq": 2,
+            "pattern": "“鉴于”",
+            "gloss_en": "In view of….",
+            "example_zh": "鉴于时间不够，会议提前结束。",
+            "example_en": "In view of limited time, the meeting ended early."
+        },
+        {
+            "level_code": "HSK6",
+            "seq": 3,
+            "pattern": "“于”字介宾",
+            "gloss_en": "Literary 介宾 with 于.",
+            "example_zh": "这得益于大家的帮助。",
+            "example_en": "This is thanks to everyone's help."
+        },
+        {
+            "level_code": "HSK6",
+            "seq": 4,
+            "pattern": "“所谓…”",
+            "gloss_en": "So-called….",
+            "example_zh": "所谓天才，其实是勤奋。",
+            "example_en": "So-called genius is really diligence."
+        },
+        {
+            "level_code": "HSK6",
+            "seq": 5,
+            "pattern": "“拿…来说”",
+            "gloss_en": "Take…for example.",
+            "example_zh": "拿这座城市来说，变化很大。",
+            "example_en": "Take this city for example: great changes."
+        }
+    ]
+}

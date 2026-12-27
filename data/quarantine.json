@@ -1,0 +1,581 @@
+{
+    "note": "Rows deliberately NOT published because they failed source cross-check. This is the honesty ledger: the pipeline isolates rather than force-ingests PDF table noise.",
+    "grammar_unpublished": [
+        {
+            "level": "HSK1",
+            "pattern": "正反疑问句",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK1",
+            "pattern": "程度副词“很\/太”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK1",
+            "pattern": "能愿动词“想\/要”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK1",
+            "pattern": "“在+地点”作状语",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK1",
+            "pattern": "时间词语的位置",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK2",
+            "pattern": "进行时“在\/正在\/呢”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK2",
+            "pattern": "“跟…一样”比况",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK2",
+            "pattern": "“太…了”感叹",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK2",
+            "pattern": "“多\/多少”疑问",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK2",
+            "pattern": "“正在…呢”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK2",
+            "pattern": "“能\/可以”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK2",
+            "pattern": "“V+得+结果\/程度”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK2",
+            "pattern": "“V+不+结果\/程度”可能补语否定",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK2",
+            "pattern": "“从…到…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK3",
+            "pattern": "被字句（基本）",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK3",
+            "pattern": "程度补语“极了\/得很”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK3",
+            "pattern": "“得\/děi”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK3",
+            "pattern": "“V+起来\/下去”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK3",
+            "pattern": "“让\/叫\/使”兼语",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK3",
+            "pattern": "“刚\/刚(才)”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK3",
+            "pattern": "“快…了\/要…了”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK4",
+            "pattern": "“无论\/不管…都…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK4",
+            "pattern": "“即使\/就算…也…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK4",
+            "pattern": "“不但…反而…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK4",
+            "pattern": "“连…都\/也…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK4",
+            "pattern": "“先…然后…再…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK4",
+            "pattern": "“要是\/万一…就…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK4",
+            "pattern": "“以免\/好”目的句",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK4",
+            "pattern": "“V+在\/到\/给+处所”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK4",
+            "pattern": "“被…给…了”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK4",
+            "pattern": "“据\/按照\/依照”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK4",
+            "pattern": "兼语句“请\/派\/命令”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK4",
+            "pattern": "“非…不可”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK4",
+            "pattern": "“V+来\/去”连动趋向",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK4",
+            "pattern": "“宁可…也…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK5",
+            "pattern": "“与其…不如…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK5",
+            "pattern": "“以至于\/以致”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK5",
+            "pattern": "“不仅…还\/也…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK5",
+            "pattern": "“为…而…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK5",
+            "pattern": "“以…为主\/为中心”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK5",
+            "pattern": "“在…方面\/上\/中”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK5",
+            "pattern": "“受…欢迎\/影响”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK5",
+            "pattern": "“V+着”表并列方式",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK5",
+            "pattern": "“所…的(所+动+的)”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK5",
+            "pattern": "“连…也\/都…带否定”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK5",
+            "pattern": "“使\/令\/让”致使句",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK5",
+            "pattern": "“是…而不是…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK5",
+            "pattern": "“之所以…是因为…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK6",
+            "pattern": "“有…有…”排比",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK6",
+            "pattern": "“无\/非\/莫…”书面否定",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK6",
+            "pattern": "“以…为…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK6",
+            "pattern": "“加以\/给以”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK6",
+            "pattern": "“受到\/遭到”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK6",
+            "pattern": "“使得”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK6",
+            "pattern": "“就…而言\/来说”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK6",
+            "pattern": "“从而\/进而”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK6",
+            "pattern": "“不仅…而且…甚至…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK6",
+            "pattern": "“越是…越…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK6",
+            "pattern": "“有+抽象名词+的+动词”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK6",
+            "pattern": "“为…起见”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK6",
+            "pattern": "“与其说…不如说…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK6",
+            "pattern": "“连…带…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK6",
+            "pattern": "“不但…连…也…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK6",
+            "pattern": "“是…的时候(了)”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK6",
+            "pattern": "“以…而著称”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK6",
+            "pattern": "“V+下来\/起来”辨析",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK6",
+            "pattern": "“所+动词+以+动词”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“非…不可”强调式",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“无…不…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“以…为鉴”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“为…所不容”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“所…者…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“之所以…乃…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“与其…孰若…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“向\/朝着…发展”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“以…为主\/为辅”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“在…看来\/看来”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“对…而言”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“有…之嫌\/之说”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“V+得+很\/多”比较程度",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“连…都…更\/何况”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“使…得以…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“被…所…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“以…为乐\/为荣”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“无…可言\/可议”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“为…而牺牲\/献身”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“由…组成\/构成”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“有…之分”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“使…变得…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“诚…也\/然…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“以…为代价”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“V+于…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“所到之处”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“不仅…而且…更…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“使…成为…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“鉴于…特…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“为…所共知\/公认”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“有目共睹\/众所周知”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“以…为目的”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“是…使然”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“在…上(方面)”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“有…的趋势\/倾向”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“非但…反而…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“使…为之…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“是…的产物\/结果”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“由…负责\/决定”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“以…为榜样\/典范”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“无…不可(每…必)”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“之所以…正在于…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“V+得+不成样子”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“是…无疑的”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“为…计”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“使…更加\/尤其…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“所难者\/所易者”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        },
+        {
+            "level": "HSK7-9",
+            "pattern": "“诚\/果…则…”",
+            "reason": "no clean contiguous match in flattened official grammar outline (PDF table-extraction noise); pending manual re-verify"
+        }
+    ],
+    "count": 115
+}

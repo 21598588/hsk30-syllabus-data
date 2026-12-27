@@ -1,0 +1,30 @@
+﻿cff-version: 1.2.0
+message: "If you use this HSK 3.0 syllabus data, please cite it as below."
+title: "HSK 3.0 Syllabus Data: grammar patterns and writing characters with radical & stroke metadata (pilot)"
+type: dataset
+authors:
+  - family-names: "Gai"
+    given-names: "Chongyang"
+    name-particle: ""
+  - name: "hsklist.com"
+    website: "https://www.hsklist.com/"
+repository-code: "https://github.com/21598588/hsk30-syllabus-data"
+url: "https://www.hsklist.com/grammar-writing/"
+license: CC-BY-4.0
+version: 0.1.0
+date-released: "2026-12-28"
+keywords:
+  - HSK
+  - HSK 3.0
+  - Chinese grammar
+  - Chinese writing characters
+  - Kangxi radicals
+  - Unihan
+  - open dataset
+  - exam syllabus 2025
+abstract: >
+  A 500-point pilot dataset derived from the official November 2025 HSK 3.0 exam syllabus:
+  59 grammar sentence patterns (cross-checked against the official grammar outline) and 441
+  required writing characters with Kangxi radical, radical index, stroke counts and stroke
+  order. Rows that failed source cross-check are published in a quarantine ledger rather
+  than silently corrected.
